@@ -1,4 +1,4 @@
-# Excel Project: Flipkart Customer Service Analytics 📊
+# Excel Project: Flipkart Customer Service Analytics 
 
 ###  Business Objective
 The goal of this project was to analyze 30,000+ customer service records to identify the primary drivers of customer dissatisfaction and churn. By surfacing these insights, the operations team can reallocate resources to high-impact problem areas.
